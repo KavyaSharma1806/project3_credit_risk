@@ -1,0 +1,31 @@
+# Data — never commit raw data to GitHub
+data/raw/
+data/processed/
+data/synthetic/
+*.csv
+*.parquet
+*.feather
+
+# Models — too large for GitHub (use Git LFS or HuggingFace Hub)
+models/*.pkl
+models/*.joblib
+models/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml

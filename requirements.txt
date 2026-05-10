@@ -1,0 +1,40 @@
+# Project 3 — Credit Risk Model
+# Install: pip install -r requirements.txt
+
+# Core data
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.0
+
+# ML
+scikit-learn==1.5.0
+lightgbm==4.3.0
+xgboost==2.0.3
+
+# Explainability
+shap==0.45.0
+
+# Synthetic data
+sdv==1.12.1
+
+# Probability calibration
+# (included in scikit-learn — CalibratedClassifierCV)
+
+# Visualization
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+
+# App
+streamlit==1.35.0
+fastapi==0.111.0
+uvicorn==0.30.0
+
+# Utilities
+python-dotenv==1.0.1
+joblib==1.4.2
+tqdm==4.66.4
+
+# Notebook
+jupyter==1.0.0
+ipykernel==6.29.4
